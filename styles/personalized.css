@@ -1,4 +1,3 @@
-
 /*
 INTRODUCCIÓN
 Distribución en dos columnas con Flexbox
@@ -61,10 +60,10 @@ Distribución BENTO con CSS Grid
     background-color: burlywood;
 }
 
+/*La foto se ve ENTERA, con su proporción original (sin recortes)*/
 .idea-inspiration img {
     width: 100%;
-    height: 220px;
-    object-fit: cover;
+    height: auto;
     border-radius: 10px;
 }
 
@@ -209,10 +208,10 @@ Pasos organizados verticalmente
     width: 30%;
 }
 
+/*La foto se ve ENTERA, con su proporción original (sin recortes)*/
 .tutorial-image img {
     width: 100%;
-    height: 160px;
-    object-fit: cover;
+    height: auto;
     border-radius: 10px;
 }
 
